@@ -1,0 +1,49 @@
+/* ============================================================
+   HP-HMI Design System — Paleta neutra, alto contraste
+   Sem decoração. Cor cromática apenas para estado/alarme.
+   ============================================================ */
+
+:root {
+  /* Fundos */
+  --bg-primary:   #1a1a1a;
+  --bg-secondary: #242424;
+  --bg-card:      #2e2e2e;
+  --bg-input:     #1a1a1a;
+
+  /* Bordas */
+  --border:       #3a3a3a;
+  --border-focus: #606060;
+
+  /* Texto */
+  --text-primary:   #e0e0e0;   /* contraste ~12:1 sobre #1a1a1a */
+  --text-secondary: #a0a0a0;   /* contraste ~5.5:1 */
+  --text-label:     #707070;
+
+  /* Estados funcionais — uso exclusivo para status/alarme */
+  --state-ok:      #00c853;   /* operacional / online */
+  --state-warn:    #f57c00;   /* atenção */
+  --state-error:   #d32f2f;   /* falha / offline */
+  --state-neutral: #757575;   /* inativo */
+
+  /* Tipografia */
+  --font: 'Inter', 'Roboto', system-ui, sans-serif;
+  --font-value: 22px;
+  --font-label: 12px;
+  --font-unit:  14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
